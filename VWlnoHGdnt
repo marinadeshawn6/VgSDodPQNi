@@ -1,0 +1,13 @@
+```python
+import random
+
+colors = ['red', 'blue', 'green', 'yellow']
+shapes = ['circle', 'square', 'triangle']
+
+for i in range(10):
+    color = random.choice(colors)
+    shape = random.choice(shapes)
+    size = random.randint(1, 10)
+
+    print(f"A {color} {shape} with size {size}")
+```
